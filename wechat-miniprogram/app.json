@@ -1,0 +1,15 @@
+{
+  "pages": [
+    "pages/game/game"
+  ],
+  "window": {
+    "navigationBarTitleText": "飞机大战",
+    "navigationBarBackgroundColor": "#0a0e27",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#0a0e27",
+    "backgroundTextStyle": "light"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents"
+}

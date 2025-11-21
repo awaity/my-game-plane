@@ -1,0 +1,23 @@
+<!--pages/game/game.wxml-->
+<view class="game-page">
+  <canvas 
+    type="2d" 
+    id="gameCanvas" 
+    class="game-canvas"
+    bindtouchstart="onTouchStart"
+    bindtouchmove="onTouchMove"
+    bindtouchend="onTouchEnd"
+  ></canvas>
+  
+  <!-- 游戏UI可以使用原生组件覆盖在Canvas上 -->
+  <view class="game-ui">
+    <view class="game-info">
+      <view class="info-item">
+        <text>分数: {{score}}</text>
+      </view>
+      <view class="info-item">
+        <text>关卡: {{stage}}</text>
+      </view>
+    </view>
+  </view>
+</view>
